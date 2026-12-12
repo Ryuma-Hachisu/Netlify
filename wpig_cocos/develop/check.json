@@ -4,5 +4,10 @@
     "review_version": "2.8.1",
     "maintenance": false,
     "sqlite": false,
-    "maintenance_text": "只今メンテナンス中になります"
+    "maintenance_text": "ただいまサーバーメンテナンス中です。復旧までしばらくお待ちください。",
+    "maintenance_text_eng": "The server is currently undergoing maintenance. Please wait until service is restored.",
+    "maintenance_text_kor": "현재 서버 점검 중입니다. 서비스가 재개될 때까지 잠시 기다려 주세요.",
+    "maintenance_text_zhtw": "伺服器目前正在維護中，請稍候，待服務恢復後再試。",
+    "maintenance_text_zhcn": "服务器正在维护中，请稍候，待服务恢复后再试。",
+    "maintenance_text_sp": "El servidor está en mantenimiento. Por favor, espera a que se restablezca el servicio."
 }
