@@ -2,11 +2,11 @@
   "packageUrl": "https://shuka-buta-b4fe5.web.app/wpig_cocos_develop/",
   "remoteVersionUrl": "",
   "remoteManifestUrl": "https://shuka-buta-b4fe5.web.app/wpig_cocos_develop/main.manifest",
-  "version": "1.0.249",
+  "version": "1.0.250",
   "engineVersion": "3.13.4",
   "assets": {
     "master.db": {
-      "md5": "b6207becf37e0cc3af0c7642a513a3c7"
+      "md5": "b892f6512dad3fc6555e3a569e0436e0"
     }
   }
 }
