@@ -2,11 +2,11 @@
   "packageUrl": "https://shuka-buta-b4fe5.web.app/pig_cocos_develop/",
   "remoteVersionUrl": "",
   "remoteManifestUrl": "https://shuka-buta-b4fe5.web.app/pig_cocos_develop/main.manifest",
-  "version": "1.0.943",
+  "version": "1.0.944",
   "engineVersion": "3.13.4",
   "assets": {
     "master.db": {
-      "md5": "3bea79dcd2ed6d155f2a0d62578701ae"
+      "md5": "7fa5d1d33965e84205c55c0ae7160d65"
     }
   }
 }
